@@ -1,0 +1,23 @@
+ MySQL.setConnection(tunnel, hostname, port, username, password, database)
+
++--------------+----------------------------------+-------------------------------------------------+ 
+| Parameter    | Default                          | Beschreibung                                    | 
++==============+==================================+=================================================+ 
+| **tunnel**   | http(s)://domain.tld/MySQL.php   | Die Web-URL zum MySQL-Connector                 | 
++--------------+----------------------------------+-------------------------------------------------+
+| **hostname** | localhost                        | Der Hostname des MySQL-Servers                  | 
++--------------+----------------------------------+-------------------------------------------------+
+| **port**     | 3306                             | Der Port des MySQL-Servers                      | 
++--------------+----------------------------------+-------------------------------------------------+
+| **username** | <Username>                       | Der Benutzername, mit dem sich angemeldet wird  | 
++--------------+----------------------------------+-------------------------------------------------+
+| **password** | <Password>                       | Das Passwort zu dem jeweiligen Benutzer         | 
++--------------+----------------------------------+-------------------------------------------------+
+| **database** | <Database>                       | Die Datenbank des MySQL-Servers                 | 
++--------------+----------------------------------+-------------------------------------------------+
+
+**Beispiel**
+
+```!javaacript
+MySQL.setConnection('https://www.domain.tld/MySQL.php', 'dbserver.domain.tld', 3306, 'root', 'MySamplePassword', 'sampleDatabase');
+```
