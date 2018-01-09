@@ -1,0 +1,17 @@
+ MySQL.query(statement, callback);
+
++----------------+--------------+-------------------------------------------------+ 
+| Parameter      | Default      | Beschreibung                                    | 
++================+==============+=================================================+ 
+| **statement**  | <Query>      | Das Query, was durchgeführt werden soll         | 
++----------------+--------------+-------------------------------------------------+
+| **callback**   | <Function>   | Callback, was nach ausführen aufgerufen wird    | 
++----------------+--------------+-------------------------------------------------+
+
+**Beispiel**
+
+```!javaacript
+MySQL.query('SELECT * FROM `myTable` WHERE `id`>=0', function(result) {
+    // some handling...
+});
+```
