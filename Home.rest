@@ -1,0 +1,11 @@
+Hier erfährst du, wie du den **MySQL-Connector** für deine UserApp bei Knuddels.de benutzt.
+
+
+   Verbindung setzen
+      Um dich mit deinem MySQL-Server zu verbinden, musst du die `Verbindungsinformationen`_ setzen.
+
+   Query durchführen
+      Hier_ erfährst du, wie du MySQL-Queries durchführst.
+
+.. _Verbindungsinformationen: https://github.com/Bizarrus/MySQL-Connector/wiki/Verbindungsdetails-setzen
+.. _Hier: https://github.com/Bizarrus/MySQL-Connector/wiki/Query-durchführen
